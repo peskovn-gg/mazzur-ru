@@ -29,6 +29,7 @@ BOOKING = "https://n1293028.yclients.com/"
 YANDEX_MAP = "https://yandex.ru/maps/org/mazur/242368060342/"
 YANDEX_REVIEWS = YANDEX_MAP + "reviews/"
 YANDEX_RATING = "5,0"  # обновляйте вручную по карточке
+YANDEX_VERIFICATION = "010e0078ff8e079b"  # Яндекс Вебмастер, не удалять: права на сайт слетят
 HOURS_TEXT = "Ежедневно 10:00–22:00, по предварительной записи"
 HOURS = [{"@type": "OpeningHoursSpecification",
           "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
@@ -272,6 +273,7 @@ def page(path, title, description, body, schemas, nav_title):
 <meta property="og:description" content="{escape(description)}">
 <meta property="og:url" content="{SITE}{path}">
 <meta property="og:image" content="{SITE}/img/og-image.jpg">
+<meta name="yandex-verification" content="{YANDEX_VERIFICATION}">
 <meta name="theme-color" content="#1a1a1a">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
