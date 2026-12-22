@@ -342,15 +342,6 @@
         <url>https://mazzur.ru/uhod-za-licom/</url>
         <description>При покупке курса из 4 пилингов пятая процедура в подарок.</description>
       </offer>
-      <offer id="uhod-za-licom-947559f6">
-        <name>Химический пилинг TCA</name>
-        <vendor>Антонина Мазур</vendor>
-        <price>5900</price>
-        <currencyId>RUB</currencyId>
-        <categoryId>9</categoryId>
-        <url>https://mazzur.ru/uhod-za-licom/</url>
-        <description>Для решения проблем с акне, глубоким постакне, гиперпигментацией и другими неровностями кожи.</description>
-      </offer>
       <offer id="uhod-za-licom-40da31ed">
         <name>Жёлтый пилинг</name>
         <vendor>Антонина Мазур</vendor>
