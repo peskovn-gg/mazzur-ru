@@ -1,0 +1,458 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-22">
+  <shop>
+    <name>Антонина Мазур</name>
+    <company>Антонина Мазур</company>
+    <url>https://mazzur.ru/</url>
+    <currencies>
+      <currency id="RUB" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1">Эко загар</category>
+      <category id="2">Детский эко загар (до 13 лет включительно)</category>
+      <category id="3">Выезд на дом (VIP)</category>
+      <category id="4">Эко загар: дополнительно</category>
+      <category id="5">Чистка лица</category>
+      <category id="6">Комплексные уходы</category>
+      <category id="7">Аппаратная косметология</category>
+      <category id="8">Массаж лица</category>
+      <category id="9">Пилинги</category>
+      <category id="10">Уход за лицом: дополнительно</category>
+      <category id="11">Ресницы</category>
+      <category id="12">Брови</category>
+      <category id="13">Брови и ресницы: комбо</category>
+    </categories>
+    <offers>
+      <offer id="eko-zagar-96cf2c23">
+        <name>Моментальный эко загар, пакет «Всё включено»</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>3700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <url>https://mazzur.ru/eko-zagar/</url>
+        <picture>https://mazzur.ru/img/eko-zagar-vse-vklyucheno.jpg</picture>
+        <description>Загар + аппаратное нанесение био-пилинга для увлажнения и выравнивания кожи + финишная пудра с шиммером на всё тело (снимает липкость, сохраняет загар до первого душа, даёт красивое мерцание).</description>
+      </offer>
+      <offer id="eko-zagar-8c83120f">
+        <name>Моментальный эко загар, пакет «Стандарт»</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>2900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <url>https://mazzur.ru/eko-zagar/</url>
+        <description>Только загар.</description>
+      </offer>
+      <offer id="eko-zagar-e3c90ca3">
+        <name>Рефреш загара «Стандарт»</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>2000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <url>https://mazzur.ru/eko-zagar/</url>
+        <picture>https://mazzur.ru/img/refresh-zagara-standart.jpg</picture>
+        <description>Обновление загара в течение недели после процедуры.</description>
+      </offer>
+      <offer id="eko-zagar-5e1e516f">
+        <name>Рефреш загара «Всё включено»</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>2700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>1</categoryId>
+        <url>https://mazzur.ru/eko-zagar/</url>
+        <picture>https://mazzur.ru/img/refresh-zagara-vse-vklyucheno.jpg</picture>
+        <description>Обновление загара в течение недели после процедуры.</description>
+      </offer>
+      <offer id="eko-zagar-c07abb27">
+        <name>Детский эко загар «Стандарт Юниор», до 13 лет включительно</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>2100</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <url>https://mazzur.ru/eko-zagar/</url>
+      </offer>
+      <offer id="eko-zagar-2a1b4989">
+        <name>Детский эко загар «Всё включено Юниор», до 13 лет включительно</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>2500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <url>https://mazzur.ru/eko-zagar/</url>
+      </offer>
+      <offer id="eko-zagar-615507f2">
+        <name>Эко загар на дому: выезд по Жуковскому</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>4000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <url>https://mazzur.ru/eko-zagar/</url>
+        <description>Плюс стоимость выбранного пакета. Выезд оплачивается один раз — загорать может любое количество человек по вашему адресу.</description>
+      </offer>
+      <offer id="eko-zagar-10f07388">
+        <name>Эко загар на дому: выезд в Раменское, Малаховку, Кратово, Белый берег</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>5000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <url>https://mazzur.ru/eko-zagar/</url>
+        <description>Плюс стоимость выбранного пакета. В другие населённые пункты — цена обсуждается.</description>
+      </offer>
+      <offer id="eko-zagar-9ad098a2">
+        <name>Био-пилинг перед эко загаром</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <url>https://mazzur.ru/eko-zagar/</url>
+        <description>Увлажнение и выравнивание кожи.</description>
+      </offer>
+      <offer id="eko-zagar-299cd08d">
+        <name>Финишная пудра с шиммером после эко загара</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <url>https://mazzur.ru/eko-zagar/</url>
+        <description>В конце процедуры.</description>
+      </offer>
+      <offer id="uhod-za-licom-08d372d4">
+        <name>Ультразвуковая чистка лица</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>3800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+        <description>На немецкой космецевтике Janssen Cosmetics, 8 этапов.</description>
+      </offer>
+      <offer id="uhod-za-licom-f9309120">
+        <name>Комбинированная чистка лица</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>4100</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+        <description>Ультразвуковая + механическая на Janssen Cosmetics, 10 этапов.</description>
+      </offer>
+      <offer id="uhod-za-licom-edb0dce1">
+        <name>Комбинированная чистка лица + пилинг</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>6100</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+      </offer>
+      <offer id="uhod-za-licom-fedc879c">
+        <name>Механическая чистка лица</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>3800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+      </offer>
+      <offer id="uhod-za-licom-267b4152">
+        <name>Чистка лица «Деликатное очищение»</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>3500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+        <description>Атравматическая 7-этапная чистка лица на немецкой космецевтике Janssen Cosmetics.</description>
+      </offer>
+      <offer id="uhod-za-licom-dcf02208">
+        <name>Чистка лица СИЯНИЕ, без красноты</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>3900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+        <description>«Японский полиш»: атравматическая чистка «на выход» на японской космецевтике DEMAX.</description>
+      </offer>
+      <offer id="uhod-za-licom-b23d4f36">
+        <name>Комбинированная чистка лица для мужчин</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>4500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+      </offer>
+      <offer id="uhod-za-licom-67884450">
+        <name>Ультразвуковая чистка лица для мужчин</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>4100</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>5</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+      </offer>
+      <offer id="uhod-za-licom-b826f800">
+        <name>Комплекс «Омоложение»</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>3900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+        <description>Три процедуры в одной: аппаратное омоложение «Наноазия» (нанесение мультипептидных сывороток), массаж лица и альгинатная маска по типу кожи. Результат — увлажнённая, сияющая кожа и ровный тон.</description>
+      </offer>
+      <offer id="uhod-za-licom-0e54ee57">
+        <name>Эстетический фул-фейс</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>7900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+        <description>Атравматическое очищение + микротоковая и карбокси-терапия: глубокое очищение, насыщение кожи кислородом, лифтинг и разглаживание морщин, чёткий овал лица без отёков.</description>
+      </offer>
+      <offer id="uhod-za-licom-ac75622a">
+        <name>Коллагеновая терапия</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>3800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+        <description>8-этапный уход для глубокого увлажнения, лифтинга и разглаживания мелких морщин. По абонементу — 2900 ₽.</description>
+      </offer>
+      <offer id="uhod-za-licom-3fa666d0">
+        <name>Безынъекционная биоревитализация</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>3500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+        <description>Бароферез с мультипептидными сыворотками. По абонементу — 3100 ₽.</description>
+      </offer>
+      <offer id="uhod-za-licom-30b7847b">
+        <name>Лифтинг-уход Janssen Cosmetics «Skin Shaping»</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>3500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+      </offer>
+      <offer id="uhod-za-licom-56197df8">
+        <name>Парафиновый СПА-уход</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>2800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+        <picture>https://mazzur.ru/img/parafinovyj-spa-uhod.jpg</picture>
+        <description>Маска для лица, кистей рук и локтей.</description>
+      </offer>
+      <offer id="uhod-za-licom-21428bc7">
+        <name>Уход для зоны вокруг глаз DEMAX</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>2500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>6</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+        <description>Японская космецевтика: разглаживает морщинки, осветляет и уплотняет кожу вокруг глаз.</description>
+      </offer>
+      <offer id="uhod-za-licom-89f52e46">
+        <name>Микротоковая терапия</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>3900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+        <description>Абонемент 5 процедур, за процедуру — 3500 ₽; абонемент 10 процедур, за процедуру — 2900 ₽.</description>
+      </offer>
+      <offer id="uhod-za-licom-6f110d75">
+        <name>Лимфодренажная микротоковая терапия</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>2700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+        <description>По абонементу — 2400 ₽.</description>
+      </offer>
+      <offer id="uhod-za-licom-94061d9f">
+        <name>Японская карбокситерапия 3D-лифтинг DEMAX</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>4300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+        <description>Неинвазивная, 6 этапов. Курс от 4 процедур, за процедуру — 3900 ₽.</description>
+      </offer>
+      <offer id="uhod-za-licom-c5cdfc17">
+        <name>Японская карбокситерапия «Акне-реконструктор» DEMAX</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>4300</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+        <description>Неинвазивная, 6 этапов. Курс от 4 процедур, за процедуру — 3900 ₽.</description>
+      </offer>
+      <offer id="uhod-za-licom-a0b2dc18">
+        <name>Комбо: карбокситерапия + пилинг для зоны вокруг глаз</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>6200</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>7</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+        <description>Курс от 4 процедур, за процедуру — 5800 ₽.</description>
+      </offer>
+      <offer id="uhod-za-licom-911998a1">
+        <name>Классический массаж лица (45 мин)</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>2800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+        <description>По абонементу — 2500 ₽.</description>
+      </offer>
+      <offer id="uhod-za-licom-b41b03d9">
+        <name>Массаж камнем гуаша (30 мин)</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>1900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+        <description>По абонементу — 1500 ₽.</description>
+      </offer>
+      <offer id="uhod-za-licom-cbe0227e">
+        <name>Классический массаж + гуаша (60 мин)</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>3400</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+        <picture>https://mazzur.ru/img/massazh-lica-guasha.jpg</picture>
+        <description>По абонементу — 2900 ₽.</description>
+      </offer>
+      <offer id="uhod-za-licom-376f9e50">
+        <name>Буккальный массаж лица (60 мин)</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>3900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>8</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+        <description>По абонементу — 3500 ₽.</description>
+      </offer>
+      <offer id="uhod-za-licom-dca9ec05">
+        <name>Химический пилинг по типу кожи (7 этапов)</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>4500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>9</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+        <description>При покупке курса из 4 пилингов пятая процедура в подарок.</description>
+      </offer>
+      <offer id="uhod-za-licom-947559f6">
+        <name>Химический пилинг TCA</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>5900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>9</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+        <description>Для решения проблем с акне, глубоким постакне, гиперпигментацией и другими неровностями кожи.</description>
+      </offer>
+      <offer id="uhod-za-licom-40da31ed">
+        <name>Жёлтый пилинг</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>6500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>9</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+      </offer>
+      <offer id="uhod-za-licom-c642a2d6">
+        <name>Пилинг для рук против гиперпигментации</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>3900</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>9</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+      </offer>
+      <offer id="uhod-za-licom-48110568">
+        <name>Парафиновое СПА для рук</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>10</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+      </offer>
+      <offer id="uhod-za-licom-94c5de54">
+        <name>Маска альгинатная или кремовая</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>10</categoryId>
+        <url>https://mazzur.ru/uhod-za-licom/</url>
+        <picture>https://mazzur.ru/img/maska-alginatnaya.jpg</picture>
+      </offer>
+      <offer id="brovi-i-resnicy-fb091a38">
+        <name>Ламинирование ресниц</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>2600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>11</categoryId>
+        <url>https://mazzur.ru/brovi-i-resnicy/</url>
+        <description>Окрашивание ресниц входит.</description>
+      </offer>
+      <offer id="brovi-i-resnicy-9ac1e945">
+        <name>Окрашивание ресниц</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>600</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>11</categoryId>
+        <url>https://mazzur.ru/brovi-i-resnicy/</url>
+      </offer>
+      <offer id="brovi-i-resnicy-b780f6e5">
+        <name>Долговременная укладка бровей</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>2500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>12</categoryId>
+        <url>https://mazzur.ru/brovi-i-resnicy/</url>
+        <description>Коррекция бровей входит.</description>
+      </offer>
+      <offer id="brovi-i-resnicy-aa7e66d0">
+        <name>Архитектура бровей</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>1500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>12</categoryId>
+        <url>https://mazzur.ru/brovi-i-resnicy/</url>
+        <description>Коррекция + окрашивание.</description>
+      </offer>
+      <offer id="brovi-i-resnicy-82ebcf7b">
+        <name>Архитектура бровей + «Счастье для бровей»</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>1800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>12</categoryId>
+        <url>https://mazzur.ru/brovi-i-resnicy/</url>
+      </offer>
+      <offer id="brovi-i-resnicy-d490128e">
+        <name>Окрашивание бровей</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>800</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>12</categoryId>
+        <url>https://mazzur.ru/brovi-i-resnicy/</url>
+      </offer>
+      <offer id="brovi-i-resnicy-d99e21df">
+        <name>Коррекция бровей пинцетом</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>12</categoryId>
+        <url>https://mazzur.ru/brovi-i-resnicy/</url>
+      </offer>
+      <offer id="brovi-i-resnicy-30debbb2">
+        <name>Коррекция бровей воском</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>12</categoryId>
+        <url>https://mazzur.ru/brovi-i-resnicy/</url>
+      </offer>
+      <offer id="brovi-i-resnicy-8d753205">
+        <name>Ламинирование ресниц + ламинирование бровей</name>
+        <vendor>Антонина Мазур</vendor>
+        <price>4700</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>13</categoryId>
+        <url>https://mazzur.ru/brovi-i-resnicy/</url>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
