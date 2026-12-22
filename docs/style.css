@@ -45,6 +45,7 @@ h3{font-size:19px;margin:30px 0 12px;color:var(--acc)}
 .card p{color:var(--mut);font-size:15px;flex:1;margin:0 0 12px}
 .from{font-size:18px}
 .split{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:center}
+.split.top-align{align-items:start;grid-template-columns:1fr 1fr}
 .more{color:var(--acc)}
 /* price */
 .price{list-style:none;margin:0;padding:0}
@@ -82,7 +83,7 @@ details p{color:var(--mut);margin:10px 0 0}
   .mtoggle:checked~.menu{display:flex}
 }
 @media (max-width:860px){
-  .hero,.split{grid-template-columns:1fr}
+  .hero,.split,.split.top-align{grid-template-columns:1fr}
   .cards,.cards.two,.gallery{grid-template-columns:1fr}
   .foot{grid-template-columns:1fr}
   .top .btn.small{display:none}
