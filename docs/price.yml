@@ -333,8 +333,8 @@
         <url>https://mazzur.ru/uhod-za-licom/</url>
         <description>По абонементу — 3500 ₽.</description>
       </offer>
-      <offer id="uhod-za-licom-dca9ec05">
-        <name>Химический пилинг по типу кожи (7 этапов)</name>
+      <offer id="uhod-za-licom-10fa9868">
+        <name>Химический пилинг по типу кожи (для лифтинга, сияния кожи, ровный тон кожи)</name>
         <vendor>Антонина Мазур</vendor>
         <price>4500</price>
         <currencyId>RUB</currencyId>
