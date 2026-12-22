@@ -669,6 +669,7 @@ FEED_PHOTOS = {
     "Рефреш загара «Всё включено»": "refresh-zagara-vse-vklyucheno.jpg",
     "Парафиновый СПА-уход": "parafinovyj-spa-uhod.jpg",
     "Классический массаж + гуаша (60 мин)": "massazh-lica-guasha.jpg",
+    "Буккальный массаж лица (60 мин)": "bukkalnyj-massazh-lica.jpg",
     "Маска альгинатная или кремовая": "maska-alginatnaya.jpg",
 }
 
