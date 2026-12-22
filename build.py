@@ -228,7 +228,7 @@ def business(catalogs=None):
         "openingHoursSpecification": HOURS,
         "description": "Эко загар (моментальный загар), чистки и уходы для лица, ламинирование ресниц и бровей, перманентный макияж, депиляция воском. Жуковский, выезд на дом.",
         "url": SITE + "/",
-        "image": [SITE + "/img/antonina-mazur-kosmetolog-zhukovskij.jpg", SITE + "/img/og-image.jpg"],
+        "image": [SITE + "/img/antonina-mazur-kosmetolog-master-zagara.jpg", SITE + "/img/og-image.jpg"],
         "logo": SITE + "/img/apple-touch-icon.png",
         "telephone": PHONE_RAW,
         "priceRange": "500–9500 ₽",
@@ -409,7 +409,7 @@ def main():
     <p class="lead">Меня зовут Антонина Мазур — я косметолог-эстетист, мастер и преподаватель моментального загара. Со мной можно пройти весь комплекс процедур: от чистки лица до ухоженных бровей и идеально ровного загара.</p>
     {cta()}
   </div>
-  {img("antonina-mazur-kosmetolog-zhukovskij.jpg", "Антонина Мазур — косметолог и мастер эко загара в Жуковском", 530, 900, "hero-img", eager=True)}
+  {img("antonina-mazur-kosmetolog-master-zagara.jpg", "Антонина Мазур — косметолог и мастер эко загара в Жуковском", 853, 1280, "hero-img", eager=True)}
 </section>
 
 <section>
