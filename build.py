@@ -228,7 +228,7 @@ def business(catalogs=None):
         "openingHoursSpecification": HOURS,
         "description": "Эко загар (моментальный загар), чистки и уходы для лица, ламинирование ресниц и бровей, перманентный макияж, депиляция воском. Жуковский, выезд на дом.",
         "url": SITE + "/",
-        "image": [SITE + "/img/antonina-mazur-kosmetolog-master-zagara.jpg", SITE + "/img/og-image.jpg"],
+        "image": [SITE + "/img/antonina-mazur-kosmetolog-master-zagara.jpg", SITE + "/img/og-image-2.jpg"],
         "logo": SITE + "/img/apple-touch-icon.png",
         "telephone": PHONE_RAW,
         "priceRange": "500–9500 ₽",
@@ -308,7 +308,10 @@ def page(path, title, description, body, schemas, nav_title):
 <meta property="og:title" content="{escape(title)}">
 <meta property="og:description" content="{escape(description)}">
 <meta property="og:url" content="{SITE}{path}">
-<meta property="og:image" content="{SITE}/img/og-image.jpg">
+<meta property="og:image" content="{SITE}/img/og-image-2.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="yandex-verification" content="{YANDEX_VERIFICATION}">
 <meta name="google-site-verification" content="{GOOGLE_VERIFICATION}">
 <meta name="theme-color" content="#1a1a1a">
