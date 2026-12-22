@@ -18,6 +18,7 @@ h3{font-size:19px;margin:30px 0 12px;color:var(--acc)}
 .logo{text-decoration:none;font-size:20px;text-transform:uppercase;letter-spacing:.04em;margin:0}
 .logo b{color:var(--acc);font-weight:500}
 .menu{display:flex;gap:18px;margin-left:auto}
+.menu a,.logo,.top .btn{white-space:nowrap}
 .menu a{text-decoration:none;color:var(--mut);font-size:15px}
 .menu a:hover,.menu a[aria-current]{color:var(--fg)}
 .mtoggle,.burger{display:none}
@@ -36,6 +37,7 @@ h3{font-size:19px;margin:30px 0 12px;color:var(--acc)}
 .crumbs a{color:var(--mut)}
 /* cards */
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cards.two{grid-template-columns:repeat(2,1fr);margin-top:20px}
 .card{display:flex;flex-direction:column;background:var(--bg2);border:1px solid var(--line);border-radius:var(--r);padding:14px;text-decoration:none;transition:.15s}
 .card:hover{border-color:var(--fg)}
 .card img{aspect-ratio:4/3;object-fit:cover}
@@ -71,16 +73,18 @@ details p{color:var(--mut);margin:10px 0 0}
 .foot{max-width:1080px;margin:40px auto 0;padding:30px 20px;display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:30px;border-top:1px solid var(--line);color:var(--mut);font-size:15px}
 .foot .links{display:flex;flex-direction:column;gap:8px}
 .copy{grid-column:1/-1;font-size:13px;margin:0}
-@media (max-width:860px){
-  .hero,.split{grid-template-columns:1fr}
-  .cards,.gallery{grid-template-columns:1fr}
-  .foot{grid-template-columns:1fr}
+@media (max-width:1240px){
   .burger{display:block;margin-left:auto;width:30px;height:22px;position:relative;cursor:pointer}
   .burger span,.burger::before,.burger::after{content:"";position:absolute;left:0;right:0;height:2px;background:var(--fg)}
   .burger::before{top:0}.burger span{top:10px}.burger::after{bottom:0}
   .menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line)}
   .menu a{padding:14px 20px;border-top:1px solid var(--line)}
   .mtoggle:checked~.menu{display:flex}
+}
+@media (max-width:860px){
+  .hero,.split{grid-template-columns:1fr}
+  .cards,.cards.two,.gallery{grid-template-columns:1fr}
+  .foot{grid-template-columns:1fr}
   .top .btn.small{display:none}
   body{font-size:16px}
 }
